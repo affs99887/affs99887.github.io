@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "tag": "v0.5.3.1",
-  "name": "v0.5.3.1 · 国内下载与更新",
-  "notes": "# v0.5.3.1 · 国内下载与更新\r\n\r\n## 更新内容\r\n\r\n- 国内下载改走 Gitee：介绍页的下载按钮和助手里的一键更新，都优先从 Gitee 取安装包，国内可以直接下载。\r\n- 一键更新先读取 Gitee 上带签名的版本信息，读不到再查 GitHub。安装包依次尝试 Gitee、介绍页、GitHub，某个地址 30 秒没有数据就换下一个；签名和 SHA256 都对得上才会安装。\r\n- 安装包不再附带设计稿和截图，从约 123 MB 降到约 79 MB。程序功能不变。\r\n\r\n## 使用\r\n\r\n下载 `XingshangAssistant-v0.5.3.1-win-x64.zip`，完整解压后运行 `行商助手.exe`，无需安装 .NET。国内下载：https://gitee.com/scape0goat/aqtw-listener/releases 。从 v0.5.3 升级时，这一次建议手动下载安装；之后在国内也能一键更新。\r\n",
+  "tag": "v0.5.5",
+  "name": "v0.5.5 · 双颈鲁特琴、采音自愈与浮窗临时交互",
+  "notes": "# v0.5.5 · 双颈鲁特琴、采音自愈与浮窗临时交互\n\n## 更新内容\n\n- 物品库扩充至 151 件 / 66 个音效组：新增 **双颈鲁特琴**（2×3 大红）音效识别；暂无原图的物品按品质底色与首字占位显示。\n- 采音异常自愈重连：音频设备切换、拔插或进程采音中断时自动按退避间隔重连，恢复后继续监听，无需手动开关。\n- 管理员权限检测提示：侧栏与“诊断”页显示当前运行权限，若游戏以高权限运行导致热键或鼠标检测受限，会给出明确提示。\n- 按住 **左 Alt + 1** 临时交互浮窗（可在“采音”页自定义）：无需切走游戏焦点即可点击筛选、试听或回放，松开自动恢复鼠标穿透。\n- 可信度分档提示：浮窗汇总行显示可信度档位与信号条，区分度偏低或差异率偏高时提示再拖一次确认。\n- 参考估值估算：浮窗汇总与候选卡片显示静态参考估算与估值区间（仅供快速评估，不代表实时市场成交价）。\n- 浮窗按格数筛选与快捷图鉴：支持在浮窗按格数一键筛选同音候选，并可快捷切换物品图鉴查阅。\n\n## 使用\n\n已安装 v0.5.3.1 及以上版本的用户，启动后在主窗口顶部点“立即更新”即可自动下载、校验并完成升级。首次下载或从更早版本升级，请到[介绍页](https://aqtw-listener.pages.dev/)输入下载验证码获取 `XingshangAssistant-v0.5.5-win-x64.zip`，完整解压后运行 `行商助手.exe`，无需安装 .NET。\n",
   "page": "https://aqtw-listener.pages.dev/",
-  "published": "2026-11-02T07:36:06Z",
+  "published": "2026-12-07T14:19:09Z",
   "package": {
-    "name": "XingshangAssistant-v0.5.3.1-win-x64.zip",
-    "size": 82714834,
-    "sha256": "9b988d3ae2656c41f98f0fc06a45e20e3134bbd563688b440d431698bdd6eaea",
+    "name": "XingshangAssistant-v0.5.5-win-x64.zip",
+    "size": 82812258,
+    "sha256": "9d5df2eead4c0bf361e24011f0d723a32bda39a542615ee6bfa5cb6d86eeafbd",
     "urls": [
-      "https://aqtw-listener.pages.dev/api/update/XingshangAssistant-v0.5.3.1-win-x64.zip"
+      "https://aqtw-listener.pages.dev/api/update/XingshangAssistant-v0.5.5-win-x64.zip"
     ]
   }
 }
